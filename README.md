@@ -27,6 +27,7 @@ To try a protected operation in Swagger, run `POST /api/auth/login`, copy `acces
 | `ACCOUNT_DB_URL` | JDBC URL when starting Java directly. Compose uses the account-db service. |
 | `ACCOUNT_DB_NAME`, `ACCOUNT_DB_USER`, `ACCOUNT_DB_PASSWORD` | Database settings. Compose supplies local development defaults. |
 | `ACCOUNT_DB_PORT`, `ACCOUNT_HTTP_BIND` | Host PostgreSQL port and HTTP bind address for Compose. |
+| `ACCOUNT_DATA_VOLUME` | Optional named volume for a separate demo database. |
 | `JWT_SECRET` | Base64-encoded random secret of at least 32 bytes. When omitted in Docker, the container generates one at startup, so existing tokens expire on container restart. |
 | `ACCOUNT_SEED_DEMO_DATA` | Enables the idempotent demo inserts. Defaults to true in Compose and false when launching Java directly. |
 

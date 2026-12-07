@@ -1,0 +1,21 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: account-ms
+  datasource:
+    url: ${ACCOUNT_DB_URL:jdbc:postgresql://localhost:5432/accountdb}
+    username: ${ACCOUNT_DB_USER:account_app}
+    password: ${ACCOUNT_DB_PASSWORD:account_local}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate.jdbc.time_zone: UTC
+
+app:
+  seed-demo-data: ${ACCOUNT_SEED_DEMO_DATA:false}
+  jwt:
+    secret: ${JWT_SECRET}

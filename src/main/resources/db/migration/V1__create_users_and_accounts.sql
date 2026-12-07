@@ -1,5 +1,5 @@
 create table users (
-    id bigint generated always as identity primary key,
+    id bigint generated always as identity (start with 6) primary key,
     first_name varchar(50) not null,
     last_name varchar(50) not null,
     email varchar(100) not null,
@@ -14,7 +14,7 @@ create table users (
 create sequence account_number_sequence as bigint start with 9 maxvalue 9999999999999999;
 
 create table accounts (
-    id bigint generated always as identity primary key,
+    id bigint generated always as identity (start with 9) primary key,
     account_number varchar(20) not null,
     currency varchar(3) not null,
     balance numeric(19, 2) not null default 0,

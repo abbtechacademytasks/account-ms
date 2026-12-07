@@ -31,3 +31,4 @@ services:
       - "${ACCOUNT_HTTP_BIND:-127.0.0.1}:8081:8081"
 volumes:
   account-data:
+    name: ${ACCOUNT_DATA_VOLUME:-${COMPOSE_PROJECT_NAME}_account-data}
